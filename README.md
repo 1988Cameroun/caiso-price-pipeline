@@ -1,5 +1,8 @@
 # CAISO day-ahead price pipeline
 
+<img width="1920" height="1080" alt="Screenshot (1884)" src="https://github.com/user-attachments/assets/ee69967b-4e7b-4746-a9ac-bdbf2c455ee3" />
+
+
 Downloads day-ahead electricity prices for California's three trading hubs, checks them, stores them as Parquet, and serves them through an API and a dashboard.
 
 ```
